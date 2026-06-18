@@ -890,32 +890,37 @@ export default function ThreeDSuggestions() {
                     {[
                       {
                         name: "Cement",
-                        qty: `${Math.round(builtUpAreaSqFt * 0.4)} Bags`,
+                        qty: `${Math.round(builtUpAreaSqFt * 0.45)} Bags`,
                         brands: "UltraTech, Ambuja, ACC"
                       },
                       {
                         name: "Steel (Rebar)",
-                        qty: `${(builtUpAreaSqFt * 3.5 / 1000).toFixed(1)} Tons`,
+                        qty: `${(builtUpAreaSqFt * 4.2 / 1000).toFixed(1)} Tons`,
                         brands: "Tata Tiscon, JSW Neo"
                       },
                       {
-                        name: "Sand & Gravel",
+                        name: "Sand",
                         qty: `${Math.round(builtUpAreaSqFt * 1.8)} CFT`,
-                        brands: "River sand / M-Sand local"
+                        brands: "M-Sand (Manufactured Sand), River Sand"
+                      },
+                      {
+                        name: "Aggregate (Gravel)",
+                        qty: `${Math.round(builtUpAreaSqFt * 1.35)} CFT`,
+                        brands: "Local 10mm / 20mm blue metal gravel"
                       },
                       {
                         name: "Red Bricks",
-                        qty: `${Math.round(builtUpAreaSqFt * 1.5)} Pcs`,
-                        brands: "Local high-quality clay bricks"
+                        qty: `${Math.round(builtUpAreaSqFt * 6.0)} Pcs`,
+                        brands: "Local high-quality chamber clay bricks"
                       },
                       {
                         name: "Flooring Tiles",
-                        qty: `${Math.round(builtUpAreaSqFt * 1.2)} Sq.Ft`,
+                        qty: `${Math.round(builtUpAreaSqFt * 1.3)} Sq.Ft`,
                         brands: budgetType === "Luxury" ? "Italian Marble / Kajaria" : "Somany, Kajaria vitrified"
                       },
                       {
                         name: "Wiring Cables",
-                        qty: `${Math.round(builtUpAreaSqFt / 250)} Coils`,
+                        qty: `${Math.round(builtUpAreaSqFt / 180)} Coils`,
                         brands: "Havells, Finolex, Polycab"
                       },
                       {
@@ -925,7 +930,7 @@ export default function ThreeDSuggestions() {
                       },
                       {
                         name: "Paint (Apex)",
-                        qty: `${Math.round(builtUpAreaSqFt * 0.18)} Litres`,
+                        qty: `${Math.round(builtUpAreaSqFt * 0.22)} Litres`,
                         brands: "Asian Paints Apex, Berger"
                       }
                     ].map((item, idx) => (
